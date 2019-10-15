@@ -1,6 +1,6 @@
 # Welcome to the HAT
 
-Note - I am not re-inventing the wheel here, I'm simple using fantastic toolsets that already exist and automating them together.
+Note - I am not re-inventing the wheel here, I'm simple using fantastic toolsets that already exist and bringing them together.
 
 The run down of this tool is to allow you to get on with other tasks whilst creds come in.
 
