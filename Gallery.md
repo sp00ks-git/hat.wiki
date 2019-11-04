@@ -1,6 +1,3 @@
-Hashcat Main Menu 
-![](https://ibb.co/rfbBqht)
+### Hashcat Main Menu 
+![](https://i.ibb.co/G3sZGDJ/hat-1.png)
 
-https://ibb.co/rfbBqht
-
-![test](https://ibb.co/rfbBqht)
