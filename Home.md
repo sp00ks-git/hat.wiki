@@ -1,4 +1,4 @@
-# Welcome to HAT
+# Introducing HAT
 
 Note - I am not re-inventing the wheel here, I'm simple using fantastic toolsets that already exist and bringing them together.
 
