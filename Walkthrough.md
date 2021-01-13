@@ -1,0 +1,2 @@
+# Hat - Hashcat Automation Tool
+
