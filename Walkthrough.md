@@ -1,4 +1,4 @@
-# Hat - Hashcat Automation Tool
+# HAT - Hashcat Automation Tool
 
 HAT was built out of the need to quickly automate multiple different attacks with a higher likelihood of success based on known information about the hash or by testing what users are more likely to do, especially in the case of AD NTLM hashes.
 
