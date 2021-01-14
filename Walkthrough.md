@@ -25,7 +25,35 @@ The first menu options allows you to select either a single hash, - A hash you c
 (7) Display Hashes Uploaded - Full Dump  
 
 
+(0) Input OS - Singular Hash  
+This purpose of this menu is when you have found a single hash that you want to crack. A copy / paste style input.
+The file will be added into a file with the same filename and corresponding pot file.
 
+(1) Input OS - Hashes From File  
+The purpose of this menu is when you have one or more hashes in a file and want to crack against a file.
 
+(2) Input Hash Dump & filter out usernames    
+This menu is useful during in AD audit / engagement where you have machine accounts, accounts with a ($) as well as user accounts. Usually you dont want to attempt to crack machine accounts as they are by design long and complex. 
+This menu will filter out all the machine accounts for you. 
+A file will be created with a suffix of '_users' denoting this is users only.
+
+(3) Input Wireless - Capture From File  
+This menu is useful when you have a .cap or .hccapx file that you want to crack. HAT will convert this for you using the PMKID method.
+This method is preferable when supported as it is more easily retrievable to use the Pairwise Master Key Identifier (PMKID) from a router using WPA/WPA2 security, which can then be used to crack the wireless password of the router. 
+While previous WPA/WPA2 cracking methods required an attacker to wait for a user to login to a wireless network and capture a full authentication 
+handshake, this new method only requires a single frame which the attacker can request from the AP because it is a regular part of the protocol.
+A file with the corresponding name and capture is created along with the pot file.
+
+(4) Run Statistical Analysis on l00t  
+This menu simples shows you stats about the passwords you have found. useful if you quickly want to understand patterns in the passwords you've already cracked to help in finding more.
+
+(5) Display l00t - Full Dump  
+A dump of the passwords found form a given pot file  
+
+(6) Display l00t - Key Information Summary (BETA)  
+This menu was designed to simply show the username and passwords found and remove all of information for quickly visualizing passwords.  
+
+(7) Display Hashes Uploaded - Full Dump  
+This menu will simple show the hashes that have been uploaded.
 
 
