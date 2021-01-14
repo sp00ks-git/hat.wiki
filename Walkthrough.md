@@ -6,11 +6,11 @@ Firstly make sure you update the wordlist directory to where you wordlists are a
 
 The directory structure that HAT expects is.. (of course you can just amend the code to your own needs)
 
--> /opt/worliststs/rockyou.txt
--> /opt/wordlists/1GB-4GB/
--> /opt/wordlists/4GB+/
--> /opt/wordlists/english-words/
--> /opt/wordlists/merged_list/
+-> /opt/worliststs/rockyou.txt  
+-> /opt/wordlists/1GB-4GB/  
+-> /opt/wordlists/4GB+/  
+-> /opt/wordlists/english-words/  
+-> /opt/wordlists/merged_list/  
 
 The first menu options allows you to select either a single hash, - A hash you can simply paste or type in, Upload a Hash from a file, Input a Hash and filter out just usernames (not machine accounts), Input a Wireless Capture file, Run stats on hashes, display loot found in full, display loot key information and finally a list of the hashes that are uploaded from a given file.
 
